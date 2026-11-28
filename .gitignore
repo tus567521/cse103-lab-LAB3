@@ -1,5 +1,5 @@
 # Python bytecode
-_pycache_/
+__pycache__/
 *.py[cod]
 *.pyo
 # Environment files
